@@ -149,6 +149,32 @@ document.addEventListener("DOMContentLoaded", function () {
         window.addEventListener("scroll", throttledOnScroll, { passive: true });
     }
 
+	const toTopButton = document.querySelector(".button-up");
+    if (toTopButton) {
+        toTopButton.addEventListener("click", (e) => {
+            if (
+                !e.target
+                    .closest(".button-up")
+                    .classList.contains("button-up--active")
+            ) {
+                return;
+            }
+
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        window.addEventListener(
+            "scroll",
+            throttle(() => {
+                if (window.scrollY > 200) {
+                    toTopButton.classList.add("button-up--active");
+                } else {
+                    toTopButton.classList.remove("button-up--active");
+                }
+            }, 200)
+        );
+    }
+
     const origin = window.location.origin;
     document.addEventListener("click", (event) => {
         if (

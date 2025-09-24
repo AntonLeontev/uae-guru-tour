@@ -120,6 +120,8 @@ button {
 	color: $color-dark-blue;
 	rotate: -90deg;
 	z-index: 50;
+	opacity: 0;
+	transition: opacity $transition-base;
 
 	@include desktop-xl {
 		display: block;
@@ -128,5 +130,9 @@ button {
 	@include desktop-2xl {
 		bottom: 48px;
 		right: 48px;
+	}
+
+	&--active {
+		opacity: 1;
 	}
 }
