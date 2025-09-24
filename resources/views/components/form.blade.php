@@ -25,6 +25,7 @@
         axios.post('/form', form).then((response) => {
                 this.$dispatch('modal', { content: 'success' });
                 this.$event.target.reset();
+				localStorage.removeItem("utmData");
             }).catch((error) => {
                 this.errors = error.response.data.errors;
             })
