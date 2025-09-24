@@ -7,6 +7,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CoralTravel - Туры в Эмираты</title>
     @vite(['resources/js/app.js', 'resources/scss/main.scss'])
+
+	<!-- Yandex.Metrika counter -->
+	<script type="text/javascript">
+		(function(m,e,t,r,i,k,a){
+			m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+			m[i].l=1*new Date();
+			for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+			k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+		})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=104269349', 'ym');
+
+		ym(104269349, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+	</script>
+	<noscript><div><img src="https://mc.yandex.ru/watch/104269349" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+	<!-- /Yandex.Metrika counter -->
 </head>
 
 <body x-data>
@@ -101,12 +115,12 @@
                 <div class="accordion-wrapper">
                     <nav class="header__mobile-nav">
                         <ul class="header__mobile-nav-list">
-                            <li><a href="#about" class="header__mobile-nav-link">О нас</a></li>
-                            <li><a href="#tours" class="header__mobile-nav-link">Примеры туров</a></li>
-                            <li><a href="#places" class="header__mobile-nav-link">Лучшие места Эмиратов</a></li>
-                            <li><a href="#advantages" class="header__mobile-nav-link">Почему мы?</a></li>
-                            <li><a href="#team" class="header__mobile-nav-link">Команда</a></li>
-                            <li><a href="#faq" class="header__mobile-nav-link">FAQ</a></li>
+                            <li><a href="#about" class="header__mobile-nav-link" @click="isMenuOpen = false">О нас</a></li>
+                            <li><a href="#tours" class="header__mobile-nav-link" @click="isMenuOpen = false">Примеры туров</a></li>
+                            <li><a href="#places" class="header__mobile-nav-link" @click="isMenuOpen = false">Лучшие места Эмиратов</a></li>
+                            <li><a href="#advantages" class="header__mobile-nav-link" @click="isMenuOpen = false">Почему мы?</a></li>
+                            <li><a href="#team" class="header__mobile-nav-link" @click="isMenuOpen = false">Команда</a></li>
+                            <li><a href="#faq" class="header__mobile-nav-link" @click="isMenuOpen = false">FAQ</a></li>
                         </ul>
                     </nav>
 
