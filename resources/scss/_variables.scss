@@ -1,0 +1,43 @@
+// Colors
+$color-yellow-400: #D59A3B;
+$color-yellow-500: #EDAE49;
+$color-tint-300: #365862;
+$color-tint-400: #0095C3;
+$color-tint-500: #00A0D2;
+$color-dark-blue: #042E3B;
+$color-beige: #F3ECE6;
+$color-white: #ffffff;
+$color-black: #000000;
+$color-red-500: #fa6f6f;
+
+// Typography
+$font-inter-tight: 'Inter_Tight', sans-serif;
+$font-great-vibes: 'Great Vibes', cursive;
+
+// Breakpoints
+$mobile: 480px;
+$tablet: 768px;
+$desktop: 1024px;
+$desktop-xl: 1280px;
+$desktop-2xl: 1536px;
+
+// Container
+$container-max-width: 1600px;
+$container-padding: 16px;
+$container-padding-desktop: 64px;
+
+// Border radius
+$border-radius-sm: 8px;
+$border-radius-md: 16px;
+$border-radius-lg: 24px;
+$border-radius-xl: 32px;
+$border-radius-full: 9999px;
+
+// Transitions
+$transition-base: 0.3s ease;
+$transition-fast: 0.2s ease;
+
+// Z-index
+$z-index-dropdown: 10;
+$z-index-header: 50;
+$z-index-modal: 100;

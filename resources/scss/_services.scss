@@ -1,0 +1,240 @@
+// Services Block
+.services {
+  position: relative;
+  padding: 48px 0;
+
+  @include tablet {
+    padding: 64px 0;
+  }
+
+  // Decorative plane
+  &__decoration {
+    position: absolute;
+    top: 0;
+    right: 16px;
+    width: 96px;
+    height: 96px;
+    display: none;
+
+    @include tablet {
+      display: block;
+      right: 32px;
+      width: 112px;
+      height: 112px;
+    }
+
+    @include desktop {
+      right: 64px;
+      width: 120px;
+      height: 120px;
+    }
+  }
+
+  &__decoration-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    @include flex-center;
+  }
+
+  &__decoration-icon {
+    width: 64px;
+    height: 64px;
+
+    @include tablet {
+      width: 72px;
+      height: 72px;
+    }
+
+    @include desktop {
+      width: 120px;
+      height: 120px;
+    }
+  }
+
+  // Header
+  &__header {
+    text-align: center;
+    margin-bottom: 48px;
+
+    @include tablet {
+      margin-bottom: 64px;
+    }
+  }
+
+  &__title {
+    color: $color-dark-blue;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+    padding: 0 16px;
+  }
+
+  // Cards
+  &__cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 0 auto;
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+  }
+
+  &__card {
+    background-color: $color-white;
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 420px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow $transition-base;
+
+    &:hover {
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    &--dark {
+      background-color: $color-dark-blue;
+      
+      .services__card-title {
+        color: $color-white;
+      }
+      
+      .services__card-subtitle {
+        color: $color-white;
+      }
+      
+      .services__card-text {
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      &:hover {
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      }
+    }
+  }
+
+  &__card-header {
+    @include flex-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+
+    @include tablet {
+      margin-bottom: 32px;
+    }
+  }
+
+  &__card-title {
+    color: $color-dark-blue;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.2;
+    flex: 1;
+    padding-right: 8px;
+
+    @include tablet {
+      font-size: 24px;
+    }
+  }
+
+  &__card-icon {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(237, 174, 73, 0.1);
+    border-radius: 50%;
+    @include flex-center;
+    margin-left: 8px;
+    flex-shrink: 0;
+
+    img {
+      width: 32px;
+      height: 40px;
+    }
+
+    &--check {
+      background: transparent;
+      
+      img {
+        width: 32px;
+        height: 36px;
+      }
+    }
+  }
+
+  &__card-content {
+    margin-bottom: 16px;
+  }
+
+  &__card-subtitle {
+    color: $color-dark-blue;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+
+  &__card-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  &__card-item {
+    @include flex-start;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__card-bullet {
+    width: 8px;
+    height: 8px;
+    background-color: $color-yellow-500;
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+  }
+
+  &__card-text {
+    color: rgba(4, 46, 59, 0.8);
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  // Bottom decoration
+  &__bottom-decoration {
+    position: absolute;
+    top: 0;
+    left: 16px;
+    width: 192px;
+    height: 96px;
+    display: none;
+
+    @include tablet {
+      display: block;
+      left: 32px;
+      width: 224px;
+      height: 104px;
+    }
+
+    @include desktop {
+      left: 64px;
+      width: 240px;
+      height: 112px;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}

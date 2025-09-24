@@ -1,0 +1,262 @@
+// Tours Block
+.tours {
+  padding-top: 64px;
+
+  &__title {
+    color: $color-dark-blue;
+    font-size: 32px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 64px;
+
+    @include desktop-xl {
+      font-size: 48px;
+    }
+  }
+
+  // Cards
+  &__cards {
+    display: flex;
+	flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 48px;
+    margin: 0 auto;
+
+    @include desktop {
+      flex-direction: row;
+    }
+  }
+
+  &__card {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+    background-color: $color-white;
+    border-radius: 24px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    flex-basis: calc(100% / 3);
+  }
+
+  &__card-request {
+	flex-basis: 220px;
+	flex-shrink: 0;
+    padding: 24px 24px 12px;
+	margin-bottom: auto;
+  }
+
+  &__card-request-title {
+    color: $color-dark-blue;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+
+  &__card-request-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  &__card-request-item {
+    @include flex-start;
+    gap: 8px;
+    margin-bottom: 12px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__card-request-rating {
+    @include flex-center;
+    gap: 8px;
+  }
+
+  &__card-request-bullet {
+	flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    background-color: $color-yellow-500;
+    border-radius: 50%;
+  }
+
+  &__card-request-text {
+    color: rgba(4, 46, 59, 0.8);
+    font-size: 16px;
+  }
+
+  &__card-request-star {
+    width: 20px;
+    height: 20px;
+  }
+
+  // Review section
+  &__card-review {
+	display: flex;
+	flex-direction: column;
+	flex-basis: 100%;
+    padding: 12px 24px 24px;
+	margin-top: auto;
+  }
+
+  &__review {
+	flex-basis: 100%;
+    background-color: $color-white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+	
+  }
+
+  &__review-header {
+    @include flex-between;
+    margin-bottom: 16px;
+  }
+
+  &__review-title {
+    color: $color-dark-blue;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  &__review-rating {
+    @include flex-center;
+    gap: 8px;
+  }
+
+  &__review-score {
+    color: $color-dark-blue;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  &__review-stars {
+    @include flex-center;
+  }
+
+  &__review-star {
+    width: 16px;
+    height: 16px;
+  }
+
+  &__review-platform {
+    width: 24px;
+    height: 24px;
+  }
+
+  &__review-text {
+    color: rgba(4, 46, 59, 0.8);
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  &__card-button {
+    @include button-base;
+    width: 100%;
+    background-color: $color-yellow-500;
+    color: $color-white;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 12px 32px;
+    border-radius: $border-radius-full;
+    margin-top: 16px;
+
+    &:hover {
+      background-color: $color-yellow-400;
+    }
+  }
+
+  // Ratings section
+  &__ratings-button {
+	margin-top: 2rem;
+    @include button-base;
+	flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    background: transparent;
+    cursor: pointer;
+
+	@include desktop {
+		flex-direction: row;
+	}
+  }
+
+  &__ratings-container {
+    @include flex-center;
+	flex-direction: column;
+    gap: 24px;
+
+	@include tablet {
+		flex-direction: row;
+	}
+  }
+
+  &__rating-group {
+    @include flex-center;
+    gap: 8px;
+  }
+
+  &__rating-score {
+    color: $color-dark-blue;
+    font-size: 24px;
+    font-weight: 500;
+  }
+
+  &__rating-stars {
+    @include flex-center;
+  }
+
+  &__rating-star {
+    width: 24px;
+    height: 24px;
+  }
+
+  &__rating-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  &__more-reviews {
+    @include flex-center;
+    gap: 12px;
+    color: $color-dark-blue;
+    font-size: 24px;
+    font-weight: 500;
+    transition: color $transition-base;
+
+    &:hover {
+      color: rgba(4, 46, 59, 0.8);
+    }
+  }
+
+  &__more-reviews-icon {
+    width: 24px;
+    height: 24px;
+    transition: transform $transition-base;
+
+    &--rotated {
+      transform: rotate(-90deg);
+    }
+  }
+
+  &__reviews-dropdown {
+    margin-top: 32px;
+	padding-bottom: 40px;
+  }
+
+  &__reviews-content {
+	  display: flex;
+	  flex-direction: column;
+	  gap: 16px;
+	  
+	  @include tablet {
+		max-height: 500px;
+		flex-direction: row;
+	}
+  }
+}

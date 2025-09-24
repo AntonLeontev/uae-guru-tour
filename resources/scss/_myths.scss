@@ -1,0 +1,158 @@
+.myths {
+  position: relative;
+  padding-top: 64px;
+  background-color: $color-beige;
+  overflow: hidden;
+
+  &__decoration {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.1;
+
+    &--left {
+		top: 0px;
+		left: 50%;
+	  transform: translateX(-200px);
+      width: 80px;
+      height: auto;
+	  z-index: -1;
+
+	  @include tablet {
+		top: -25px;
+		width: 120px;
+		left: 30px;
+	  	transform: translateX(0px);
+	  }
+
+	  @include desktop {
+		top: -35px;
+	  }
+
+      @include desktop-xl {
+        top: -30px;
+        width: 320px;
+		left: -85px;
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    &--right {
+		top: 0px;
+		right: 50%;
+	  transform: translateX(200px);
+      width: 80px;
+      height: auto;
+	  z-index: -1;
+
+	  @include tablet {
+		top: -25px;
+		width: 120px;
+		right: 30px;
+	  	transform: translateX(0px);
+	  }
+
+	  @include desktop {
+		top: -35px;
+	  }
+
+      @include desktop-xl {
+        top: -30px;
+        width: 320px;
+		right: -85px;
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: $z-index-dropdown;
+	margin-bottom: 40px;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: 32px;
+
+    @include desktop-xl {
+      margin-bottom: 48px;
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__card {
+    background-color: $color-white;
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow $transition-base;
+
+    &:hover {
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+  }
+
+  &__card-header {
+    @include flex-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  &__card-title {
+    color: $color-dark-blue;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  &__card-icon {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(237, 174, 73, 0.1);
+    border-radius: 50%;
+    @include flex-center;
+    flex-shrink: 0;
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__card-text {
+    color: rgba(4, 46, 59, 0.8);
+    font-size: 16px;
+    line-height: 1.4;
+
+    @include desktop {
+      font-size: 18px;
+    }
+  }
+}
+
+

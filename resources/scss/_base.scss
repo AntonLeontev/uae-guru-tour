@@ -1,0 +1,132 @@
+// Font face
+@font-face {
+  font-family: 'Inter_Tight';
+  src: url('../fonts/AnyConv.com__InterTight-VariableFont_wght.woff2'),
+       url('../fonts/InterTight-VariableFont_wght.ttf');
+	font-display: swap;
+}
+
+// Reset and base styles
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-inter-tight;
+  background-color: $color-beige;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  color: $color-dark-blue;
+}
+
+// Offset anchor scrolling to account for fixed header on mobile/tablet
+section[id] {
+  scroll-margin-top: 72px;
+
+  @include tablet {
+    scroll-margin-top: 84px;
+  }
+
+  // On desktop-xl header is not fixed
+  @include desktop-xl {
+    scroll-margin-top: 0;
+  }
+}
+
+button {
+  cursor: pointer;
+}
+
+[x-cloak] {
+  display: none !important;
+}
+
+// Container utility
+.container {
+  @include container;
+}
+
+.h2-title {
+	font-size: 1.75rem;
+	font-weight: 400;
+
+	@include tablet {
+		font-size: 2rem;
+	}
+
+	@include desktop {
+		font-size: 3rem;
+	}
+}
+
+.decorative-wave--top {
+	position: relative;
+	top: 1px;
+    width: 100%;
+	display: flex;
+	align-items: flex-end;
+    height: auto;
+    overflow: hidden;
+
+    img {
+		width: 100%;
+		height: auto;
+		display: block;
+    }
+}
+
+// Accordion animations (from original styles)
+.accordion-wrapper {
+  min-height: 0;
+}
+
+.accordion-animation {
+  display: grid;
+  grid-template-rows: 0fr;
+  overflow: hidden;
+  transition: grid-template-rows 0.2s ease-in-out;
+
+  &_active {
+    grid-template-rows: 1fr;
+  }
+}
+
+// Common utility classes
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.button-up {
+	display: none;
+	position: fixed;
+	bottom: 24px;
+	right: 24px;
+	width: 48px;
+	height: 48px;
+	border: none;
+	border-radius: 50%;
+	background-color: $color-white;
+	color: $color-dark-blue;
+	rotate: -90deg;
+	z-index: 50;
+
+	@include desktop-xl {
+		display: block;
+	}
+
+	@include desktop-2xl {
+		bottom: 48px;
+		right: 48px;
+	}
+}

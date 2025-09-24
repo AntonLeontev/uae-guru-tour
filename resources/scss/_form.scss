@@ -1,0 +1,304 @@
+// Form Block
+.form-section {
+	background: $color-beige;
+	
+	&--blue {
+	  background: linear-gradient(to bottom, $color-tint-500, $color-beige);
+  }
+
+  &__container {
+    background-color: rgba(4, 46, 59, 0.7);
+    @include backdrop-blur(20px);
+    border-radius: 32px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+
+    @include tablet {
+      padding: 48px;
+    }
+
+    @include desktop-xl {
+      padding: 64px;
+    }
+  }
+
+  &__background {
+    position: absolute;
+    inset: 0;
+    border-radius: 32px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.3;
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: $z-index-dropdown;
+    display: flex;
+    flex-direction: column;
+	align-items: center;
+    gap: 32px;
+
+    @include desktop-xl {
+      flex-direction: row;
+      gap: 64px;
+    }
+  }
+
+  // Form section
+  &__form-container {
+    flex: 1;
+    max-width: 727px;
+  }
+
+  &__header {
+    margin-bottom: 32px;
+
+    @include desktop-xl {
+      margin-bottom: 64px;
+    }
+  }
+
+  &__title {
+    color: $color-white;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+	text-align: center;
+
+    @include desktop-xl {
+		text-align: left;
+      margin-bottom: 24px;
+    }
+  }
+
+  &__subtitle {
+    color: $color-white;
+    font-size: 1rem;
+    font-weight: 500;
+	text-align: center;
+
+    @include desktop-xl {
+      font-size: 1.125rem;
+	  text-align: left;
+    }
+  }
+
+  // Form
+  &__form {
+    display: flex;
+    flex-direction: column;
+	align-items: center;
+    gap: 16px;
+  }
+
+  &__fields {
+    display: flex;
+    flex-direction: column;
+	align-items: center;
+    gap: 0;
+	width: 100%;
+  }
+
+  &__field {
+    width: 100%;
+    max-width: 525px;
+    margin-bottom: 16px;
+  }
+
+  &__input-container {
+    background-color: rgba(255, 255, 255, 0.16);
+    @include backdrop-blur(20px);
+    border-radius: $border-radius-full;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    height: 52px;
+    @include flex-center;
+    padding: 0 16px;
+
+    @include tablet {
+      height: 67px;
+      padding: 0 24px;
+    }
+  }
+
+  &__input {
+    background: transparent;
+    color: $color-white;
+    font-size: 14px;
+    width: 100%;
+	height: 100%;
+    border: none;
+    outline: none;
+
+    @include tablet {
+      font-size: 16px;
+    }
+
+    &::placeholder {
+      color: rgba(255, 255, 255, 0.5);
+    }
+  }
+
+  // Checkbox
+  &__checkbox-container {
+    @include flex-start;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  &__checkbox-wrapper {
+	flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    background-color: rgba(255, 255, 255, 0.16);
+    @include backdrop-blur(20px);
+    border: 1px solid $color-white;
+    border-radius: 4px;
+    @include flex-center;
+    cursor: pointer;
+  }
+
+  &__checkbox {
+    display: none;
+  }
+
+  &__checkbox-icon {
+    width: 12px;
+    height: 12px;
+    color: $color-white;
+    transition: opacity $transition-base;
+    opacity: 0;
+
+    &--checked {
+      opacity: 1;
+    }
+  }
+
+  &__checkbox-label {
+    color: $color-white;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  &__error {
+    color: $color-red-500;
+    font-size: 14px;
+    margin-top: 6px;
+  }
+
+  // Buttons
+  &__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 525px;
+	width: 100%;
+
+    @include tablet {
+      flex-direction: row;
+    }
+  }
+
+  &__button {
+    @include button-base;
+    flex: 1;
+    height: 52px;
+    padding: 16px 24px;
+    border-radius: $border-radius-full;
+    font-size: 16px;
+    font-weight: 500;
+	width: 100%;
+
+    @include tablet {
+      font-size: 18px;
+      padding: 16px 32px;
+    }
+
+    &--primary {
+      background-color: $color-yellow-500;
+      color: $color-white;
+
+      &:hover {
+        background-color: $color-yellow-400;
+      }
+    }
+
+	&--loading {
+		.btn__text {
+			visibility: hidden;
+		}
+
+		.loader {
+			visibility: visible!important;
+		}
+	}
+
+    &--secondary {
+      background-color: rgba(255, 255, 255, 0.16);
+      @include backdrop-blur(20px);
+      border: 1px solid $color-white;
+      color: $color-white;
+      font-weight: 400;
+      @include flex-center;
+      gap: 8px;
+
+      @include tablet {
+        font-size: 16px;
+      }
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+      }
+    }
+
+	.loader {
+		position: absolute;
+		visibility: hidden;
+	}
+  }
+
+  &__button-icon {
+    width: 20px;
+    height: 20px;
+
+    @include tablet {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__button-text {
+    &--mobile {
+      @media (min-width: 640px) {
+        display: none;
+      }
+    }
+
+    &--desktop {
+      display: none;
+
+      @media (min-width: 640px) {
+        display: inline;
+      }
+    }
+  }
+
+  // Chat section
+  &__chat {
+    flex: 1;
+    position: relative;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+}

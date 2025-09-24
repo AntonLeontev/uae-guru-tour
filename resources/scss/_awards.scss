@@ -1,0 +1,430 @@
+// Awards Block
+.awards {
+  position: relative;
+  padding: 64px 0;
+  background-color: $color-beige;
+  overflow: hidden;
+
+  // Decorative elements
+  &__decoration {
+    position: absolute;
+
+    &--wave-1 {
+		display: none;
+      top: 144px;
+      right: 50%;
+	  transform: translateX(655px);
+      width: 384px;
+      height: 80px;
+
+	  @include desktop-xl {
+		display: block;
+	  }
+
+      img {
+        width: 100%;
+        height: 100%;
+        color: $color-yellow-500;
+      }
+    }
+
+    &--wave-2 {
+		display: none;
+      top: 64px;
+      left: 50%;
+	  transform: translateX(-655px);
+      width: 384px;
+      height: 80px;
+
+	  @include desktop-xl {
+		display: block;
+	  }
+
+      img {
+        width: 100%;
+        height: 100%;
+        color: $color-yellow-500;
+      }
+    }
+
+    &--circle-1 {
+		display: none;
+      top: 10px;
+      left: 50%;
+	  transform: translateX(-500px);
+      width: 144px;
+      height: 144px;
+	  border-radius: 50%;
+	  overflow: hidden;
+
+	  @include desktop-xl {
+		display: block;
+	  }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &--circle-2 {
+		display: none;
+      top: 155px;
+      right: 50%;
+	  transform: translateX(500px);
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+	  overflow: hidden;
+
+	  @include desktop-xl {
+		display: block;
+	  }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: $z-index-dropdown;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  &__title {
+    color: $color-dark-blue;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 64px;
+  }
+
+  // Facts section
+  &__facts {
+    margin-bottom: 32px;
+  }
+
+  &__section-label {
+    @include flex-center;
+    margin-bottom: 32px;
+  }
+
+  &__label {
+    background-color: $color-tint-500;
+    border-radius: $border-radius-full;
+    padding: 4px 16px;
+
+    span {
+      color: $color-white;
+      font-size: 18px;
+      font-weight: 500;
+    }
+  }
+
+  &__facts-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 64px;
+
+    @include desktop {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__fact-card {
+    background-color: $color-white;
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 400px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: box-shadow $transition-base;
+
+    &:hover {
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    &--dark {
+      background-color: $color-dark-blue;
+      position: relative;
+      overflow: hidden;
+
+      .awards__fact-title {
+        color: $color-white;
+      }
+
+      .awards__fact-text {
+        color: $color-white;
+      }
+
+      .awards__fact-link {
+        color: $color-white;
+
+        &:hover {
+          color: rgba(255, 255, 255, 0.8);
+        }
+      }
+
+      .awards__fact-link-circle {
+        border-color: $color-white;
+      }
+
+      &:hover {
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+      }
+    }
+  }
+
+  &__fact-header {
+    @include flex-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+  }
+
+  &__fact-title {
+    color: $color-dark-blue;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    flex: 1;
+  }
+
+  &__fact-icon {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(237, 174, 73, 0.1);
+    border-radius: 50%;
+    @include flex-center;
+    margin-left: 8px;
+    flex-shrink: 0;
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__fact-text {
+    color: $color-dark-blue;
+    font-size: 1.25rem;
+    line-height: 1.2;
+	font-weight: 500;
+  }
+
+  &__fact-link {
+    @include flex-start;
+    gap: 8px;
+    color: $color-dark-blue;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color $transition-base;
+	margin-top: 12px;
+	border: none;
+	background: none;
+	cursor: pointer;
+  }
+
+  // Background image for dark card
+  &__fact-background {
+    position: absolute;
+    inset: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__fact-background-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(4, 46, 59, 0.9), rgba(4, 46, 59, 0.3) 25%, transparent 35%);
+  }
+
+  &__fact-background-content {
+    position: relative;
+    z-index: $z-index-dropdown;
+  }
+
+  // Awards section
+  &__awards-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include desktop {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &__award-card {
+    position: relative;
+    background-color: $color-dark-blue;
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 360px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: box-shadow $transition-base;
+
+    &:hover {
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    &--info {
+      background-color: $color-dark-blue;
+      justify-content: space-between;
+    }
+  }
+
+  &__award-background {
+    position: absolute;
+    inset: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__award-background-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(4, 46, 59, 0.9), rgba(4, 46, 59, 0.2), transparent);
+  }
+
+  &__fact-background-content {
+	margin-top: auto;
+  }
+
+  &__award-icon {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    @include flex-center;
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__award-content {
+    position: relative;
+    z-index: $z-index-dropdown;
+  }
+
+  &__award-title {
+    color: $color-white;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  &__award-link {
+    @include flex-start;
+    gap: 8px;
+    color: $color-white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color $transition-base;
+	border: none;
+	background: none;
+	cursor: pointer;
+
+    &:hover {
+      color: rgba(255, 255, 255, 0.8);
+    }
+  }
+
+  // Info card specific
+  &__info-number {
+    color: $color-white;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 24px;
+    text-align: left;
+  }
+
+  &__info-text {
+    color: $color-white;
+    font-size: 18px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+  }
+
+  &__info-pagination {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  &__info-dot {
+    width: 28px;
+    height: 4px;
+    border-radius: $border-radius-full;
+	transition: background-color $transition-base;
+
+    // Swiper pagination bullets reset
+    display: inline-block;
+    margin: 0 2px;
+    opacity: 1;
+
+    &.swiper-pagination-bullet {
+      width: 28px;
+      height: 4px;
+      border-radius: $border-radius-full;
+      background-color: rgba(255, 255, 255, 0.4);
+	  cursor: pointer;
+    }
+
+    &--active {
+      background-color: $color-yellow-500!important;
+    }
+
+    &--inactive {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+  }
+
+  // Ensure only one slide visible and fade effect looks smooth
+  .awards-swiper {
+    width: 100%;
+    height: 100%;
+
+    .swiper-slide {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+  }
+}

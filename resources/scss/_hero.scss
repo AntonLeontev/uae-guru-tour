@@ -1,0 +1,196 @@
+// Hero Block
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #1f2937, #374151);
+  border-radius: 0 0 32px 32px;
+  overflow: hidden;
+  padding-top: 57px;
+
+  @include desktop-xl {
+    padding-top: 0;
+	min-height: unset;
+	height: 100vh;
+	max-height: 1080px;
+  }
+
+  // Background
+  &__background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__background-image {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__background-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(4, 46, 59, 0.7);
+  }
+
+  // Content
+  &__content {
+    position: relative;
+    z-index: $z-index-dropdown;
+    padding-top: 32px;
+    padding-bottom: 80px;
+
+    @include desktop-xl {
+      padding-top: 48px;
+    }
+  }
+
+  &__title {
+    color: $color-white;
+    font-size: 32px;
+    text-align: center;
+    line-height: 1.1;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+
+    @include desktop-xl {
+      text-align: left;
+      font-size: 52px;
+      max-width: 757px;
+      margin-bottom: 64px;
+    }
+  }
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @include desktop-xl {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+  }
+
+  // CTA Section
+  &__cta {
+    max-width: 425px;
+    margin-bottom: 32px;
+
+    @include desktop-xl {
+      margin-bottom: 0;
+    }
+  }
+
+  &__info-card {
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    @include backdrop-blur(20px);
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+
+  &__info-title {
+    color: $color-white;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+
+  &__info-text {
+    color: $color-white;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  &__cta-button {
+    @include button-base;
+    width: 100%;
+    background-color: $color-yellow-500;
+    color: $color-white;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 12px;
+    border-radius: $border-radius-full;
+    line-height: 1;
+
+    &:hover {
+      background-color: $color-yellow-400;
+    }
+  }
+
+  // Features Section
+  &__features {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 454px;
+  }
+
+  &__feature-card {
+    background-color: $color-white;
+    border-radius: 24px;
+    padding: 24px;
+    @include flex-between;
+  }
+
+  &__feature-text {
+    color: $color-dark-blue;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.4;
+    flex: 1;
+  }
+
+  &__feature-icon {
+    width: 48px;
+    height: 48px;
+    margin-left: 24px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__steps-card {
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    @include backdrop-blur(20px);
+    border-radius: 24px;
+    padding: 16px 24px;
+  }
+
+  &__step {
+    @include flex-start;
+  }
+
+  &__step-number {
+    color: $color-white;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    min-width: 80px;
+  }
+
+  &__step-text {
+    color: $color-white;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  &__step-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 16px 0;
+  }
+}

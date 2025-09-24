@@ -1,0 +1,100 @@
+// Footer styles
+.footer {
+  background-color: $color-dark-blue;
+  color: $color-white;
+  position: relative;
+  overflow: hidden;
+  padding-top: 200px;
+
+  &__header {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  &__top {
+    position: absolute;
+	top: 0px;
+    width: 100%;
+	display: flex;
+	align-items: flex-end;
+    height: auto;
+    overflow: hidden;
+	rotate: 180deg;
+
+    img {
+		width: 100%;
+		height: auto;
+		display: block;
+    }
+  }
+
+  &__content {
+    @include container;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 32px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__company-name {
+    font-family: $font-inter-tight;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.2;
+    color: $color-white;
+    margin: 0;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-family: $font-inter-tight;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    color: $color-white;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 20px;
+    color: $color-tint-300;
+    text-decoration: none;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-tint-400;
+      text-decoration: underline;
+    }
+  }
+
+  @include mobile {
+    &__content {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+}
+
+
