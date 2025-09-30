@@ -45,7 +45,8 @@
                 </div>
                 <div class="header__logo-text">CoralTravel</div>
                 <div class="header__company-info">
-                    <span class="header__company-text">Турагентство</span>
+                    <span class="header__company-text">Турагентство Guru Tour</span>
+                    {{-- <span class="header__company-text"></span> --}}
                 </div>
             </a>
 
@@ -146,7 +147,7 @@
                         </a>
 
                         <!-- Yandex Rating -->
-                        <a class="header__rating" href="" target="_blank">
+                        <a class="header__rating" href="https://yandex.ru/maps/org/coral_travel/202586051156/reviews/?ll=37.610074%2C55.723676&utm_content=more-reviews&utm_medium=reviews&utm_source=maps-reviews-widget&z=15" target="_blank">
                             <span class="header__rating-score">5.0</span>
                             <div class="header__rating-stars">
                                 <img src="{{ Vite::asset('resources/images/icons/rate-star.svg') }}" alt="star"
@@ -625,12 +626,15 @@
 
                             <div class="" style="width: 100%;">
                                 <div style="width:100%;height:500px;overflow:hidden;position:relative;">
-                                    <iframe
-                                        style="width:100%;height:100%;border:1px solid #e6e6e6;border-radius:8px;box-sizing:border-box"
-                                        src="https://yandex.ru/maps-reviews-widget/103756781090?comments"></iframe>
+                                    <iframe id="big_light_70000001080158393" frameborder="0" width="100%" height="100%" sandbox="allow-modals allow-forms allow-scripts allow-same-origin allow-popups allow-top-navigation-by-user-activation"></iframe><script type="text/javascript">((r,u)=>{const l=document.getElementById(r);l.contentWindow.document.open(),l.contentWindow.document.write(decodeURIComponent(escape(atob(u)))),l.contentWindow.document.close()})("big_light_70000001080158393", "PGhlYWQ+PHNjcmlwdCB0eXBlPSJ0ZXh0L2phdmFzY3JpcHQiPgogICAgd2luZG93Ll9fc2l6ZV9fPSdiaWcnOwogICAgd2luZG93Ll9fdGhlbWVfXz0nbGlnaHQnOwogICAgd2luZG93Ll9fYnJhbmNoSWRfXz0nJwogICAgd2luZG93Ll9fb3JnSWRfXz0nNzAwMDAwMDEwODAxNTgzOTMnCiAgIDwvc2NyaXB0PjxzY3JpcHQgY3Jvc3NvcmlnaW49ImFub255bW91cyIgdHlwZT0ibW9kdWxlIiBzcmM9Imh0dHBzOi8vZGlzay4yZ2lzLmNvbS93aWRnZXQtY29uc3RydWN0b3IvYXNzZXRzL2lmcmFtZS5qcyI+PC9zY3JpcHQ+PGxpbmsgcmVsPSJtb2R1bGVwcmVsb2FkIiBjcm9zc29yaWdpbj0iYW5vbnltb3VzIiBocmVmPSJodHRwczovL2Rpc2suMmdpcy5jb20vd2lkZ2V0LWNvbnN0cnVjdG9yL2Fzc2V0cy9kZWZhdWx0cy5qcyI+PGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBjcm9zc29yaWdpbj0iYW5vbnltb3VzIiBocmVmPSJodHRwczovL2Rpc2suMmdpcy5jb20vd2lkZ2V0LWNvbnN0cnVjdG9yL2Fzc2V0cy9kZWZhdWx0cy5jc3MiPjwvaGVhZD48Ym9keT48ZGl2IGlkPSJpZnJhbWUiPjwvZGl2PjwvYm9keT4=")</script>
                                 </div>
                             </div>
                         </div>
+						{{-- <div>
+							<iframe
+									style="width:100%;height:100%;border:1px solid #e6e6e6;border-radius:8px;box-sizing:border-box"
+									src="https://yandex.ru/maps-reviews-widget/103756781090?comments"></iframe>
+						</div> --}}
                     </div>
                 </div>
             </div>
@@ -787,13 +791,13 @@
         <!-- Background decorative elements -->
         <div class="places__decoration places__decoration--left">
             <!-- <svg viewBox="0 0 500 500">
-  <path d="M72.92 41.67C72.92 41.67 125 95 200 150C275 205 350 260 427.09 458.33" stroke="currentColor" stroke-width="2" fill="none"/>
-  </svg> -->
+			<path d="M72.92 41.67C72.92 41.67 125 95 200 150C275 205 350 260 427.09 458.33" stroke="currentColor" stroke-width="2" fill="none"/>
+			</svg> -->
         </div>
         <div class="places__decoration places__decoration--right">
-            <!-- <svg viewBox="0 0 500 500">
-  <path d="M72.92 41.67C72.92 41.67 125 95 200 150C275 205 350 260 427.09 458.33" stroke="currentColor" stroke-width="2" fill="none"/>
-  </svg> -->
+					<!-- <svg viewBox="0 0 500 500">
+					<path d="M72.92 41.67C72.92 41.67 125 95 200 150C275 205 350 260 427.09 458.33" stroke="currentColor" stroke-width="2" fill="none"/>
+					</svg> -->
         </div>
 
         <!-- Sun background element -->
@@ -921,7 +925,7 @@
                                     <div class="places__card-overlay"></div>
                                 </div>
                                 <div class="places__card-content">
-                                    <h3 class="places__card-title">Sonara Camp</h3>
+                                    <h3 class="places__card-title">Дубай Молл и шопинг</h3>
                                 </div>
                             </div>
                         </div>
@@ -1014,6 +1018,8 @@
 
                         <div class="client-service__images">
                             <div class="client-service__image">
+								<img src="{{ Vite::asset('resources/images/client-service/presents.jpg') }}"
+                                    alt="Award" loading="lazy">
                             </div>
                             <div class="client-service__image">
                                 <img src="{{ Vite::asset('resources/images/client-service/award-image.webp') }}"
@@ -1236,18 +1242,26 @@
                                 <ul class="team__founder-details">
                                     <li class="team__founder-detail">
                                         <div class="team__founder-bullet"></div>
-                                        <span class="team__founder-text">Основатель "Гуру Тур"</span>
+                                        <span class="team__founder-text">Основатель и идейный вдохновитель Guru Tour</span>
                                     </li>
                                     <li class="team__founder-detail">
                                         <div class="team__founder-bullet"></div>
                                         <span class="team__founder-text">Автор и организатор камерных туров</span>
+                                    </li>
+                                    <li class="team__founder-detail">
+                                        <div class="team__founder-bullet"></div>
+                                        <span class="team__founder-text">Резидент женских клубов</span>
+                                    </li>
+                                    <li class="team__founder-detail">
+                                        <div class="team__founder-bullet"></div>
+                                        <span class="team__founder-text">Тревел эксперт для профильных СМИ</span>
                                     </li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                     <div class="team__founder-image">
-                        <img src="{{ Vite::asset('resources/images/team/anna-founder-5b868b.webp') }}"
+                        <img src="{{ Vite::asset('resources/images/team/anna-founder.webp') }}"
                             alt="Анна Барсегян">
                     </div>
                 </div>
@@ -1371,7 +1385,7 @@
                 <!-- Award 1: Sberbank -->
                 <div class="awards__award-card">
                     <div class="awards__award-background">
-                        <img src="{{ Vite::asset('resources/images/awards/award-sberbank.webp') }}"
+                        <img src="{{ Vite::asset('resources/images/awards/award-sberbank.jpg') }}"
                             alt="Sberbank award">
                     </div>
                     <div class="awards__award-background-overlay"></div>
@@ -1741,7 +1755,8 @@
                     <div class="faq__answer-wrap">
                         <div class="accordion-animation" :class="{ 'accordion-animation_active': openId === 6 }">
                             <div class="accordion-wrapper">
-                                <div class="faq__answer">Зимой +23…+28 днём, море около +22…+24 — купаться можно.
+                                <div class="faq__answer">Температура воздуха до 24, воды до 22))
+									Купаться прохладно, но мы знаем места в каких эмиратах теплее
                                 </div>
                             </div>
                         </div>
@@ -1829,14 +1844,13 @@
             <div class="other-countries__cards">
                 <div class="other-countries__card">
                     <div class="other-countries__card-bg">
-                        <img src="{{ Vite::asset('resources/images/other-countries/maldives.webp') }}"
+                        <img src="{{ Vite::asset('resources/images/other-countries/maldives.jpg') }}"
                             alt="Подбор тура на Мальдивы">
                     </div>
                     <div class="other-countries__card-overlay"></div>
                     <div class="other-countries__card-content">
-                        <h3 class="other-countries__card-title">Подбор тура на Мальдивы</h3>
-                        <a href="https://maldives.guru-tour.ru" target="_blank" class="other-countries__link">
-                            <span>Перейти</span>
+						<a href="https://maldives.guru-tour.ru" target="_blank" class="other-countries__link">
+							<span class="other-countries__card-title">Подбор тура на Мальдивы</span>
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <rect x="0.5" y="0.5" width="23" height="23" rx="11.5"
@@ -1854,14 +1868,13 @@
 
                 <div class="other-countries__card">
                     <div class="other-countries__card-bg">
-                        <img src="{{ Vite::asset('resources/images/other-countries/turkey.webp') }}"
+                        <img src="{{ Vite::asset('resources/images/other-countries/turkey.jpg') }}"
                             alt="Подбор тура в Турцию">
                     </div>
                     <div class="other-countries__card-overlay"></div>
                     <div class="other-countries__card-content">
-                        <h3 class="other-countries__card-title">Подбор тура в Турцию</h3>
-                        <a href="https://turkey.guru-tour.ru" target="_blank" class="other-countries__link">
-                            <span>Перейти</span>
+						<a href="https://turkey.guru-tour.ru" target="_blank" class="other-countries__link">
+							<span class="other-countries__card-title">Подбор тура в Турцию</span>
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <rect x="0.5" y="0.5" width="23" height="23" rx="11.5"
@@ -1887,10 +1900,80 @@
         </div>
 
         <div class="footer__header" aria-hidden="true"></div>
-        <div class="footer__content">
+		<div class="footer__content container">
+			<div class="footer__column">
+				{{-- <div class="footer__column-title">Контакты</div> --}}
+				<div class="footer__column-content">
+					<a href="mailto:info@guru-tour.ru" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M12 15c.81 0 1.5-.3 2.11-.89c.59-.61.89-1.3.89-2.11s-.3-1.5-.89-2.11C13.5 9.3 12.81 9 12 9s-1.5.3-2.11.89C9.3 10.5 9 11.19 9 12s.3 1.5.89 2.11c.61.59 1.3.89 2.11.89m0-13c2.75 0 5.1 1 7.05 2.95S22 9.25 22 12v1.45c0 1-.35 1.85-1 2.55c-.7.67-1.5 1-2.5 1c-1.2 0-2.19-.5-2.94-1.5c-1 1-2.18 1.5-3.56 1.5c-1.37 0-2.55-.5-3.54-1.46C7.5 14.55 7 13.38 7 12c0-1.37.5-2.55 1.46-3.54C9.45 7.5 10.63 7 12 7c1.38 0 2.55.5 3.54 1.46C16.5 9.45 17 10.63 17 12v1.45c0 .41.16.77.46 1.08s.65.47 1.04.47c.42 0 .77-.16 1.07-.47s.43-.67.43-1.08V12c0-2.19-.77-4.07-2.35-5.65S14.19 4 12 4s-4.07.77-5.65 2.35S4 9.81 4 12s.77 4.07 2.35 5.65S9.81 20 12 20h5v2h-5c-2.75 0-5.1-1-7.05-2.95S2 14.75 2 12s1-5.1 2.95-7.05S9.25 2 12 2"/></svg>
+						</div>
+						<div class="footer__column-item-content">info@guru-tour.ru</div>
+					</a>
+					<a href="https://wa.me/79859217707" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<img src="{{ Vite::asset('resources/images/form/whatsapp-icon.svg') }}" alt="WhatsApp"
+                                class="footer__column-item-icon-img">
+						</div>
+						<div class="footer__column-item-content">WhatsApp</div>
+					</a>
+					<a href="https://t.me/gurutour" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23l7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3L3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z" fill="currentColor"/></svg>
+						</div>
+						<div class="footer__column-item-content">Telegram</div>
+					</a>
+				</div>
+			</div>
+			<div class="footer__column">
+				<div class="footer__column-content">
+					<a href="https://yandex.ru/maps/-/CLuoRQzd" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M12 11.5A2.5 2.5 0 0 1 9.5 9A2.5 2.5 0 0 1 12 6.5A2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7"/></svg>
+						</div>
+						<div class="footer__column-item-content">Москва, ТЦ Конкорд Маркет, ул.Шаболовка, 10, стр.1</div>
+					</a>
+					<a href="tel:+74951090075" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20 15.5c-1.2 0-2.5-.2-3.6-.6h-.3c-.3 0-.5.1-.7.3l-2.2 2.2c-2.8-1.5-5.2-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1c-.3-1.1-.5-2.4-.5-3.6c0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1c0 9.4 7.6 17 17 17c.5 0 1-.5 1-1v-3.5c0-.5-.5-1-1-1M5 5h1.5c.1.9.3 1.8.5 2.6L5.8 8.8C5.4 7.6 5.1 6.3 5 5m14 14c-1.3-.1-2.6-.4-3.8-.8l1.2-1.2c.8.2 1.7.4 2.6.4z"/></svg>
+						</div>
+						<div class="footer__column-item-content">+74951090075</div>
+					</a>
+					<a href="tel:+74959217707" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20 15.5c-1.2 0-2.5-.2-3.6-.6h-.3c-.3 0-.5.1-.7.3l-2.2 2.2c-2.8-1.5-5.2-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1c-.3-1.1-.5-2.4-.5-3.6c0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1c0 9.4 7.6 17 17 17c.5 0 1-.5 1-1v-3.5c0-.5-.5-1-1-1M5 5h1.5c.1.9.3 1.8.5 2.6L5.8 8.8C5.4 7.6 5.1 6.3 5 5m14 14c-1.3-.1-2.6-.4-3.8-.8l1.2-1.2c.8.2 1.7.4 2.6.4z"/></svg>
+						</div>
+						<div class="footer__column-item-content">+74959217707</div>
+					</a>
+				</div>
+			</div>
+			<div class="footer__column">
+				<div class="footer__column-content">
+					<a href="https://yandex.ru/maps/-/CLuoRQzd" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M12 11.5A2.5 2.5 0 0 1 9.5 9A2.5 2.5 0 0 1 12 6.5A2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7"/></svg>
+						</div>
+						<div class="footer__column-item-content">Москва, ТЦ Тропа, ул.Профсоюзная, д.118</div>
+					</a>
+					<a href="tel:+74957760275" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20 15.5c-1.2 0-2.5-.2-3.6-.6h-.3c-.3 0-.5.1-.7.3l-2.2 2.2c-2.8-1.5-5.2-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1c-.3-1.1-.5-2.4-.5-3.6c0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1c0 9.4 7.6 17 17 17c.5 0 1-.5 1-1v-3.5c0-.5-.5-1-1-1M5 5h1.5c.1.9.3 1.8.5 2.6L5.8 8.8C5.4 7.6 5.1 6.3 5 5m14 14c-1.3-.1-2.6-.4-3.8-.8l1.2-1.2c.8.2 1.7.4 2.6.4z"/></svg>
+						</div>
+						<div class="footer__column-item-content">+74957760275</div>
+					</a>
+					<a href="tel:+79167167707" class="footer__column-item">
+						<div class="footer__column-item-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20 15.5c-1.2 0-2.5-.2-3.6-.6h-.3c-.3 0-.5.1-.7.3l-2.2 2.2c-2.8-1.5-5.2-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1c-.3-1.1-.5-2.4-.5-3.6c0-.5-.5-1-1-1H4c-.5 0-1 .5-1 1c0 9.4 7.6 17 17 17c.5 0 1-.5 1-1v-3.5c0-.5-.5-1-1-1M5 5h1.5c.1.9.3 1.8.5 2.6L5.8 8.8C5.4 7.6 5.1 6.3 5 5m14 14c-1.3-.1-2.6-.4-3.8-.8l1.2-1.2c.8.2 1.7.4 2.6.4z"/></svg>
+						</div>
+						<div class="footer__column-item-content">+79167167707</div>
+					</a>
+				</div>
+			</div>
+		</div>
+        <div class="footer__footer">
             <div class="footer__info">
                 <div class="footer__brand">
-                    <h3 class="footer__company-name">GuruTour</h3>
+                    <h3 class="footer__company-name">Guru Tour</h3>
                 </div>
                 <div class="footer__text">
                     <span>ООО "ГУРУ ТУР"</span>

@@ -5,6 +5,12 @@
   }
 }
 
+@mixin tablet-sm {
+  @media (min-width: $mobile) {
+    @content;
+  }
+}
+
 @mixin tablet {
   @media (min-width: $tablet) {
     @content;
