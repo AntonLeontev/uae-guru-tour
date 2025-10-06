@@ -61,6 +61,11 @@
   &__company-info {
     @include flex-center;
     flex-direction: column;
+	column-gap: 4px;
+
+	@media (min-width: 365px) {
+		flex-direction: row;
+	}
   }
 
   &__company-text {

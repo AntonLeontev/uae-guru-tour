@@ -45,8 +45,8 @@
                 </div>
                 <div class="header__logo-text">CoralTravel</div>
                 <div class="header__company-info">
-                    <span class="header__company-text">Турагентство Guru Tour</span>
-                    {{-- <span class="header__company-text"></span> --}}
+                    <span class="header__company-text">Турагентство</span>
+                    <span class="header__company-text">Guru Tour</span>
                 </div>
             </a>
 
