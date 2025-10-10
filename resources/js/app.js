@@ -6,6 +6,7 @@ import "swiper/css/effect-fade";
 import { Navigation, Pagination, EffectFade } from "swiper/modules";
 import throttle from "./throttle";
 import "./utmHandling";
+import "./cookieNotice";
 
 import.meta.glob([
     "/resources/images/**",

@@ -1,0 +1,58 @@
+.cookie-notice {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: $color-white;
+  padding: 16px 0;
+  border-top: 1px solid $color-dark-blue;
+  z-index: $z-index-header;
+
+  @include tablet {
+    padding: 20px;
+	bottom: 1rem;
+	right: 1rem;
+	left: auto;
+	max-width: 500px;
+	border: 1px solid $color-dark-blue;
+	border-radius: $border-radius-lg;
+  }
+
+  .container {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	justify-content: space-between;
+
+	@include tablet {
+		flex-direction: row;
+		padding: 0;
+	}
+  }
+
+  &__content {
+	  font-size: 0.875rem;
+
+	  @include tablet {
+		font-size: 1rem;
+	  }
+	
+	a {
+		color: $color-dark-blue;
+		transition: all $transition-base;
+
+		&:hover {
+			color: $color-yellow-400;
+		}
+	}
+  }
+
+  .cookie-notice__button {
+	flex: 0 0 auto;
+	padding: 7px 16px;
+	background-color: $color-yellow-500;
+	border: none;
+	border-radius: $border-radius-full;
+	height: min-content;
+  }
+}

@@ -125,18 +125,23 @@
     color: $color-white;
   }
 
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+  }
+
   &__link {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     height: 1.25rem;
     color: $color-tint-300;
-    text-decoration: none;
+    text-decoration: underline;
     transition: color $transition-fast;
 
     &:hover {
       color: $color-tint-400;
-      text-decoration: underline;
     }
   }
 

@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" type="image/x-icon" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CoralTravel - Туры в Эмираты</title>
+    <title>CoralTravel Турагентство Гуру Тур - Туры в Объединенные Арабские Эмираты</title>
     @vite(['resources/js/app.js', 'resources/scss/main.scss'])
 
 	<!-- Yandex.Metrika counter -->
@@ -1980,8 +1980,12 @@
                     <span>ИНН 7724888175</span>
                 </div>
             </div>
-            <a class="footer__link" href="/policy.pdf" target="_blank" rel="noopener">Политика обработки
-                персональных данных</a>
+
+			<div class="footer__links">
+				<a class="footer__link" href="/policy.pdf" target="_blank" rel="noopener">Политика обработки
+					персональных данных</a>
+				<a class="footer__link" href="/agreement.pdf" target="_blank" rel="noopener">Согласие на обработку персональных данных</a>
+			</div>
         </div>
     </footer>
 
@@ -2155,7 +2159,6 @@
                 fill="currentColor" />
         </svg>
     </button>
-
 </body>
 
 </html>
