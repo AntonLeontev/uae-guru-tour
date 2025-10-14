@@ -1414,7 +1414,7 @@
                 <!-- Award 2: Coral Starway -->
                 <div class="awards__award-card">
                     <div class="awards__award-background">
-                        <img src="{{ Vite::asset('resources/images/awards/award-coral.webp') }}" alt="Coral award">
+                        <img src="{{ Vite::asset('resources/images/awards/starway.webp') }}" alt="Coral award">
                     </div>
                     <div class="awards__award-background-overlay"></div>
                     <div class="awards__award-icon">
@@ -1477,7 +1477,8 @@
                     <div class="swiper awards-swiper">
                         <div class="swiper-wrapper">
                             <!-- Slide 1 -->
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" style="background-image: url({{ Vite::asset('resources/images/awards/hotels.webp') }}); background-size: cover; background-position: center;">
+								<div class="awards__award-background-overlay"></div>
                                 <div class="awards__info-number">01</div>
                                 <p class="awards__info-text">Лучшие партнёры лакшери-отелей Турции: Calista Luxury
                                     Resort, Rixos Hotels, NG Phaselis</p>

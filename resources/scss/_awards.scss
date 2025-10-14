@@ -292,6 +292,7 @@
     }
 
     &--info {
+		padding: 0;
       background-color: $color-dark-blue;
       justify-content: space-between;
     }
@@ -374,10 +375,12 @@
   }
 
   &__info-text {
+	position: relative;
     color: $color-white;
     font-size: 18px;
     line-height: 1.2;
     margin-bottom: 24px;
+	font-weight: 500;
   }
 
   &__info-pagination {
@@ -385,6 +388,14 @@
     gap: 4px;
     align-items: center;
     justify-content: flex-start;
+  }
+
+  &__info-image {
+	position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+	z-index: 0;
   }
 
   &__info-dot {
@@ -425,6 +436,12 @@
       flex-direction: column;
       justify-content: space-between;
       height: 100%;
+	  padding: 24px;
     }
+
+	.swiper-pagination {
+		bottom: 24px;
+		left: 24px;
+	}
   }
 }
