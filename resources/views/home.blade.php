@@ -1485,15 +1485,17 @@
                             </div>
 
                             <!-- Slide 2 -->
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" style="background-image: url({{ Vite::asset('resources/images/awards/russ-express.webp') }}); background-size: cover; background-position: center;">
+								<div class="awards__award-background-overlay"></div>
                                 <div class="awards__info-number">02</div>
-                                <p class="awards__info-text">Надежный партнер страховой компании ERV </p>
+                                <p class="awards__info-text">Являемся Драгоценным партнером оператора Русский Экспресс</p>
                             </div>
 
                             <!-- Slide 3 -->
-                            <div class="swiper-slide">
+                            <div class="swiper-slide" style="background-image: url({{ Vite::asset('resources/images/awards/phaselis.webp') }}); background-size: cover; background-position: center;">
+								<div class="awards__award-background-overlay"></div>
                                 <div class="awards__info-number">03</div>
-                                <p class="awards__info-text">Эксперты по индивидуальным и VIP-турам у ClickVoyage </p>
+                                <p class="awards__info-text">Входим в ТОП100 агентов в отеле NG Phaselis</p>
                             </div>
 
                             <!-- Slide 4 -->
@@ -2078,7 +2080,7 @@
                             </p>
                         </div>
                         <div class="modal-award__image">
-                            <img src="{{ Vite::asset('resources/images/modals/starway.jpg') }}"
+                            <img src="{{ Vite::asset('resources/images/modals/starway.webp') }}"
                                 alt="Sberbank award">
                         </div>
                     </div>
